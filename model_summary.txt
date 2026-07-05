@@ -1,0 +1,12 @@
+GLOBAL SUPPLY CHAIN RISK ENGINE - MODEL SUMMARY
+==================================================
+Dataset size: 10000 shipment records
+Model: Random Forest Classifier (300 trees)
+Accuracy: 84.35%
+
+Top 5 Feature Importances:
+  geopolitical_risk_index: 0.3755
+  weather_severity_index: 0.3110
+  port_congestion_index: 0.0709
+  carrier_reliability_score: 0.0538
+  distance_km: 0.0478
